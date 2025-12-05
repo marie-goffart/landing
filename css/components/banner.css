@@ -1,0 +1,23 @@
+.banner {
+	background-image: linear-gradient(-225deg, rgba(86, 200, 133, 0.5) 10%, skyblue 90%), url(../../images/background.jpg);
+	background-size: cover;      /* fait en sorte que l'image couvre tout l'espace */
+  	background-position: center; /* centre l'image sur le sujet */
+  	background-repeat: no-repeat;
+	color: white;
+	padding: 100px 0px;
+}
+
+.banner .btn-green {
+    margin-top: 20px; /* pushes the button down only in the banner */
+    display: inline-block; /* ensures the margin works properly */
+}
+
+.banner h1 {
+	font-size: 50px;
+}
+
+.banner h2 {
+	font-size: 30px;
+	font-weight: lighter;
+	margin-bottom: 10px;
+}
